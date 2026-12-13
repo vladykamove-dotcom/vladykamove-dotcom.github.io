@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1B2430">
+<meta name="format-detection" content="telephone=no">
+<title>Архитектура Перехода · для клуба Нины Урюпиной — персональное сопровождение</title>
+<meta name="description" content="Делаете больше, а потолок на той же высоте? Находим причины и меняем их: кармический менеджмент (причинно-следственные связи) и коучинг. Первая встреча бесплатная.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Архитектура Перехода">
+<meta property="og:title" content="Архитектура Перехода — персональное сопровождение">
+<meta property="og:description" content="Делаете больше, а потолок на той же высоте? Находим причины и меняем их: кармический менеджмент (причинно-следственные связи) и коучинг. Первая встреча бесплатная.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%231B2430%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2745%27%20text-anchor%3D%27middle%27%20font-family%3D%27Georgia%2Cserif%27%20font-size%3D%2740%27%20fill%3D%27%23C9B08A%27%3E%D0%90%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<style>html{-webkit-text-size-adjust:100%;text-size-adjust:100%}html,body{margin:0}</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+  :root{
+    --ink:#1B2430;
+    --ink-2:#26313F;
+    --ground:#F3EDE4;
+    --surface:#FCF9F4;
+    --line:#E2D7C6;
+    --text:#2A2723;
+    --muted:#6E655C;
+    --accent:#9A7B4F;
+    --accent-soft:#C9B08A;
+    --on-dark:#EDE6DA;
+    --on-dark-muted:#A9A296;
+    --shadow:0 1px 2px rgba(43,36,26,.05);
+    --display:"Cormorant Garamond","Iowan Old Style","Times New Roman",serif;
+    --body:"Manrope","Helvetica Neue",Arial,sans-serif;
+    --measure:40rem;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --ink:#10151B;
+      --ink-2:#18202A;
+      --ground:#151A20;
+      --surface:#1D242C;
+      --line:#2E3742;
+      --text:#E9E3D8;
+      --muted:#A39C91;
+      --accent:#C6A46C;
+      --accent-soft:#8E7B5C;
+      --on-dark:#E9E3D8;
+      --on-dark-muted:#A39C91;
+      --shadow:0 1px 2px rgba(0,0,0,.4);
+    }
+  }
+  :root[data-theme="dark"]{
+    --ink:#10151B;
+    --ink-2:#18202A;
+    --ground:#151A20;
+    --surface:#1D242C;
+    --line:#2E3742;
+    --text:#E9E3D8;
+    --muted:#A39C91;
+    --accent:#C6A46C;
+    --accent-soft:#8E7B5C;
+    --on-dark:#E9E3D8;
+    --on-dark-muted:#A39C91;
+    --shadow:0 1px 2px rgba(0,0,0,.4);
+  }
+
+  body{
+    background:var(--ground);
+    color:var(--text);
+    font-family:var(--body);
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  *{box-sizing:border-box}
+  img{max-width:100%}
+
+  .wrap{max-width:62rem;margin-inline:auto;padding-inline:20px}
+  .narrow{max-width:var(--measure)}
+
+  section{padding-block:clamp(3.5rem,8vw,6.5rem)}
+  .dark{background:var(--ink);color:var(--on-dark)}
+  .dark .muted{color:var(--on-dark-muted)}
+  .cream{background:var(--surface)}
+
+  h1,h2,h3,.display{font-family:var(--display);font-weight:500;text-wrap:balance;letter-spacing:.005em}
+  h1{font-size:clamp(2.2rem,6.2vw,3.9rem);line-height:1.08;margin:0}
+  h2{font-size:clamp(1.8rem,4.4vw,2.7rem);line-height:1.15;margin:.2em 0 .6em}
+  h3{font-size:clamp(1.3rem,2.6vw,1.6rem);line-height:1.2;margin:0 0 .4em}
+  p{margin:0 0 1.1em;max-width:var(--measure)}
+  .lead{font-size:clamp(1.05rem,2.1vw,1.2rem)}
+  strong{font-weight:700}
+
+  .eyebrow{
+    font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--accent);margin:0 0 .9rem;
+  }
+  .dark .eyebrow{color:var(--accent-soft)}
+
+  .rule{width:3.5rem;height:1px;background:var(--accent);border:0;margin:2rem 0}
+
+  /* header */
+  .topbar{
+    position:sticky;top:env(safe-area-inset-top,0px);z-index:20;
+    background:var(--ink);color:var(--on-dark);
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  .topbar .wrap{display:flex;align-items:center;gap:1.5rem;min-height:58px}
+  .brand{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--on-dark)}
+  .topnav{margin-left:auto;display:flex;gap:1.4rem;font-size:.82rem}
+  .topnav a{color:var(--on-dark-muted);text-decoration:none}
+  .topnav a:hover{color:var(--on-dark)}
+  @media (max-width:760px){.topnav{display:none}}
+
+  /* hero */
+  .hero{background:var(--ink);color:var(--on-dark);padding-block:clamp(3rem,9vw,6rem)}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:clamp(2rem,5vw,4rem);align-items:end}
+  @media (max-width:860px){.hero-grid{grid-template-columns:1fr}}
+  .hero h1{color:#fff}
+  .hero .sub{color:var(--on-dark-muted);font-size:1.07rem;margin-top:1.4rem;max-width:34rem}
+  .spheres{
+    margin-top:1.3rem;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent-soft);line-height:2;max-width:32rem;
+  }
+  .hero .cta-row{margin-top:2.2rem}
+
+  .hero-portrait{margin:0;align-self:end}
+  .hero-portrait img{
+    width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;
+    border-radius:3px;display:block;
+    box-shadow:0 22px 50px rgba(0,0,0,.4);
+  }
+  @media (max-width:860px){
+    .hero-portrait{max-width:22rem;margin-top:2.4rem}
+  }
+  .author-portrait{margin:0 0 1.8rem;max-width:17rem}
+  .author-portrait img{
+    width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 18%;
+    border-radius:3px;display:block;border:1px solid var(--line);
+  }
+
+  .photo-slot{
+    border:1px dashed rgba(255,255,255,.28);
+    aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;
+    text-align:center;color:var(--on-dark-muted);font-size:.8rem;line-height:1.5;
+    padding:1rem;margin:0;
+  }
+  .photo-slot.light{border-color:var(--line);color:var(--muted);background:var(--surface)}
+  .photo-slot.wide{aspect-ratio:16/10}
+
+  /* buttons */
+  .cta-row{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+  .btn{
+    display:inline-block;padding:.95rem 1.7rem;border-radius:4px;
+    font-weight:600;font-size:.97rem;text-decoration:none;border:1px solid transparent;
+  }
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:#87693f}
+  .btn-ghost{border-color:currentColor;color:inherit;background:transparent}
+  .btn-ghost:hover{background:rgba(154,123,79,.1)}
+  .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .note{font-size:.88rem;color:var(--muted);max-width:32rem;margin-top:1rem}
+  .dark .note{color:var(--on-dark-muted)}
+
+  /* lists */
+  ul.plain{list-style:none;padding:0;margin:0 0 1.5rem;max-width:var(--measure)}
+  ul.plain li{position:relative;padding-left:1.4rem;margin-bottom:.7rem}
+  ul.plain li::before{
+    content:"";position:absolute;left:0;top:.72em;width:6px;height:6px;border-radius:50%;
+    background:var(--accent);
+  }
+  ul.ticks{list-style:none;padding:0;margin:0;display:grid;gap:.75rem;max-width:var(--measure)}
+  ul.ticks li{position:relative;padding-left:1.7rem}
+  ul.ticks li::before{content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:700}
+
+  /* pull quote */
+  .pull{
+    font-family:var(--display);font-style:italic;font-size:clamp(1.25rem,3vw,1.6rem);
+    line-height:1.4;max-width:34rem;margin:2.5rem 0 1rem;
+  }
+  .pull-src{font-size:.85rem;color:var(--muted);letter-spacing:.02em}
+  .dark .pull-src{color:var(--on-dark-muted)}
+
+  /* chain */
+  .chain{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin:2rem 0 1.2rem;padding:0;list-style:none}
+  .chain li{
+    font-size:.86rem;letter-spacing:.02em;padding:.5rem .85rem;
+    border:1px solid var(--line);border-radius:999px;background:var(--surface);
+  }
+  .chain li:last-child{border-color:var(--accent);color:var(--accent);font-weight:600}
+  .chain .arrow{border:0;background:none;color:var(--accent);padding:0 .1rem}
+
+  /* stage cards */
+  .stages{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2rem}
+  @media (max-width:760px){.stages{grid-template-columns:1fr}}
+  .stage{
+    background:var(--surface);border:1px solid var(--line);border-radius:6px;
+    padding:1.6rem 1.5rem;display:flex;flex-direction:column;gap:.5rem;
+  }
+  .stage .num{font-family:var(--display);font-size:1.5rem;color:var(--accent);line-height:1}
+  .stage h3{margin:.2rem 0 .1rem}
+  .stage p{margin:0;font-size:.96rem}
+  .stage .out{font-size:.88rem;color:var(--muted);border-top:1px solid var(--line);padding-top:.8rem;margin-top:.4rem}
+
+  /* steps */
+  .step{border-top:1px solid var(--line);padding-top:1.6rem;margin-top:1.6rem;max-width:var(--measure)}
+  .step .label{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700}
+
+  /* price */
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}
+  @media (max-width:760px){.two-col{grid-template-columns:1fr}}
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1.8rem 1.6rem}
+  .price{font-family:var(--display);font-size:clamp(2.4rem,7vw,3.4rem);line-height:1;color:var(--text);margin:.6rem 0 .3rem}
+  .price small{font-size:.9rem;font-family:var(--body);color:var(--muted);display:block;margin-top:.7rem;line-height:1.5}
+
+  /* numbers */
+  .figures{display:flex;flex-wrap:wrap;gap:2.5rem;margin:2rem 0 0}
+  .figure .n{font-family:var(--display);font-size:2.4rem;color:var(--accent);line-height:1}
+  .figure .t{font-size:.87rem;color:var(--muted);max-width:11rem;margin-top:.3rem}
+
+  /* cases */
+  .cases{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2rem}
+  @media (max-width:760px){.cases{grid-template-columns:1fr}}
+  .case{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1.5rem}
+  .case .who{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:.6rem}
+  .case dl{margin:0;display:grid;gap:.6rem}
+  .case dt{font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .case dd{margin:.15rem 0 0;font-size:.95rem}
+
+  .quotes{display:grid;gap:1rem;margin-top:2rem}
+  .quote{background:var(--surface);border-left:2px solid var(--accent);padding:1.2rem 1.4rem;border-radius:0 6px 6px 0}
+  .quote p{margin:0 0 .5rem;font-family:var(--display);font-style:italic;font-size:1.12rem;line-height:1.45}
+  .quote span{font-size:.84rem;color:var(--muted)}
+
+  /* wide image band */
+  .band{padding-block:clamp(2.5rem,6vw,4rem) 0}
+  .band-img{margin:0}
+  .band-img img{
+    width:100%;aspect-ratio:16/7;object-fit:cover;object-position:62% 26%;
+    border-radius:3px;display:block;
+  }
+  @media (max-width:760px){.band-img img{aspect-ratio:4/3;object-position:62% 22%}}
+  .after-band{padding-top:clamp(2.5rem,6vw,4rem)}
+
+  /* certificates */
+  .certs{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+    gap:1rem;margin-top:2.2rem;
+  }
+  .certs figure{margin:0;display:flex;flex-direction:column;gap:.6rem}
+  .certs img{
+    width:100%;height:210px;object-fit:contain;background:#fff;
+    border:1px solid var(--line);border-radius:4px;padding:.6rem;
+  }
+  .certs figcaption{font-size:.78rem;line-height:1.45;color:var(--muted)}
+  .dark .certs figcaption{color:var(--on-dark-muted)}
+
+  /* faq */
+  details{border-bottom:1px solid var(--line);max-width:var(--measure)}
+  details summary{
+    cursor:pointer;list-style:none;padding:1.1rem 2rem 1.1rem 0;position:relative;
+    font-weight:600;font-size:1.02rem;
+  }
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";position:absolute;right:.2rem;top:1rem;color:var(--accent);font-size:1.3rem;line-height:1}
+  details[open] summary::after{content:"–"}
+  details .answer{padding:0 0 1.2rem;color:var(--muted)}
+  details .answer p{margin:0}
+
+  /* final */
+  .final{text-align:center}
+  .final h2{color:#fff}
+  .final .cta-row{justify-content:center}
+  .contacts{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin-top:1.6rem}
+
+  footer{background:var(--ink-2);color:var(--on-dark-muted);font-size:.85rem;padding-block:2.5rem}
+  footer a{color:var(--accent-soft)}
+  footer p{max-width:none}
+
+  /* sticky mobile cta */
+  .mobile-cta{display:none}
+  @media (max-width:760px){
+    .mobile-cta{
+      display:block;position:fixed;left:0;right:0;bottom:0;z-index:30;
+      background:var(--ink);padding:.7rem 16px;
+      padding-bottom:calc(.7rem + env(safe-area-inset-bottom,0px));
+      border-top:1px solid rgba(255,255,255,.1);
+    }
+    .mobile-cta .btn{display:block;text-align:center}
+    body{padding-bottom:5rem}
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <span class="brand">Архитектура Перехода</span>
+    <nav class="topnav">
+      <a href="#pochemu">Почему сейчас</a>
+      <a href="#metod">Метод</a>
+      <a href="#vedu">Моя часть</a>
+      <a href="#rezultaty">Результаты</a>
+    </nav>
+  </div>
+</header>
+<section>
+  <div class="wrap narrow" style="margin-inline:auto">
+    <p class="eyebrow">Только для участников бизнес-клуба Нины Урюпиной</p>
+    <h1 style="margin-bottom:1.2rem">Три места на личную работу со мной. В декабре</h1>
+    <p class="lead">С января я перехожу на новый формат: провожу первую и завершающую сессии, а сопровождение ведут менторы моей команды. Поэтому беру ещё троих человек лично. Последних.</p>
+
+    <div class="panel">
+      <h3>Личное сопровождение «Архитектура Перехода»</h3>
+      <p>Полный маршрут: от разбора причин до того момента, когда новое держится само. От двух до шести месяцев, по согласованию.</p>
+      <p class="price">50 000 ₽
+        <small>Вместо от 85 000 ₽. Такой цены на личную работу со мной больше не будет — потому что с января я не беру людей лично.</small>
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://app.lava.top/products/99229b28-70c9-43b8-bea9-cc6f185b3eb3">Занять место — 50 000 ₽</a>
+      </div>
+    </div>
+
+    <p class="note">Три места, по порядку оплаты. Оплата до конца декабря.</p>
+  </div>
+</section>
+<section class="dark" id="pochemu">
+  <div class="wrap narrow" style="margin-inline:auto">
+    <p class="eyebrow">Почему именно сейчас</p>
+    <h2>С января я работаю иначе</h2>
+    <p class="muted">Метод вырос из моей личной практики, но дальше он должен жить без меня в каждом звонке. Поэтому с 2027 года я перехожу на формат, который давно выстраивала: провожу стратегическую диагностику и завершающую сессию, подбираю ментора под ваш запрос, смотрю записи встреч, присутствую в вашем чате и отвечаю за качество маршрута. Само сопровождение ведёт ментор моей команды.</p>
+    <p class="muted">Это сильнее для клиента: ментор подбирается под сферу и под то, как вы воспринимаете информацию. И стоит это от 85 000 ₽.</p>
+    <p class="muted">Но декабрь — ещё мой. Три человека пройдут весь путь со мной лично, от первой встречи до последней.</p>
+  </div>
+</section>
+<section id="metod">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="eyebrow">Метод</p>
+      <h2>Четыре этапа Архитектуры Перехода</h2>
+      <p>В основе работы — <strong>кармический менеджмент (причинно-следственные связи)</strong>, системное мышление, коучинг и предпринимательский опыт. Этапы идут последовательно, но глубина и темп у каждого человека свои.</p>
+    </div>
+    <div class="stages">
+      <article class="stage">
+        <span class="num">I</span>
+        <h3>Диагностика</h3>
+        <p>Смотрим не на одну проблему, а на всю картину: что происходит в разных сферах, что повторяется, где вы уже делаете правильно и не замечаете этого.</p>
+        <p class="out">Остаётся: карта изменений и ключевые причины текущих результатов.</p>
+      </article>
+      <article class="stage">
+        <span class="num">II</span>
+        <h3>Освобождение</h3>
+        <p>Находим, что держит вас на прежней высоте: привычные реакции, старые договорённости с собой, способы поступать с людьми, которые когда-то спасали, а теперь мешают.</p>
+        <p class="out">Остаётся: свободные внимание и ресурс для нового.</p>
+      </article>
+      <article class="stage">
+        <span class="num">III</span>
+        <h3>Новая архитектура</h3>
+        <p>Ставим на место новые причины: другие решения, другие разговоры, другие действия — каждое под вашу конкретную цель, а не вообще.</p>
+        <p class="out">Остаётся: понятный маршрут и практики на каждый день.</p>
+      </article>
+      <article class="stage">
+        <span class="num">IV</span>
+        <h3>Масштабирование</h3>
+        <p>Доводим новое до автоматизма, чтобы оно держалось без вашего постоянного контроля — и выдерживало следующую высоту.</p>
+        <p class="out">Остаётся: изменения становятся образом жизни, а не усилием.</p>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="after-band">
+  <div class="wrap narrow">
+    <p class="eyebrow">Результат работы</p>
+    <h2>Что вы получаете</h2>
+    <ul class="ticks">
+      <li><strong>Ясное понимание причин</strong> — почему ваша ситуация сложилась именно так.</li>
+      <li><strong>Персональную карту изменений</strong> — от точки, где вы сейчас, до той, куда идёте.</li>
+      <li><strong>Индивидуальный маршрут сопровождения</strong>, а не общую программу.</li>
+      <li><strong>Ментора под ваш запрос</strong> и моё участие на всём маршруте.</li>
+      <li><strong>Поддержку между встречами</strong> — там, где обычно всё и решается.</li>
+      <li><strong>Практики и инструменты</strong>, которые остаются с вами после сопровождения.</li>
+      <li><strong>Систему, которая начинает работать на ваши цели</strong>, а не против них.</li>
+    </ul>
+  </div>
+</section>
+<section class="cream" id="vedu">
+  <div class="wrap narrow" style="margin-inline:auto">
+    <p class="eyebrow">Моя часть работы</p>
+    <h2>Я веду вас до результата, а не выдаю методику</h2>
+    <p class="lead">Люди не меняются не потому, что им не хватает знаний. Знания есть почти у всех. Не хватает человека, который рядом, когда практика начинает разваливаться — на третьей неделе, когда первый запал прошёл, а результата ещё не видно.</p>
+    <p>Поэтому моя работа не заканчивается на встрече. Между сессиями я в вашем чате. Если маршрут перестал работать — мы его меняем, а не делаем вид, что всё идёт по плану. Если вы останавливаетесь — я это замечаю и возвращаю вас в работу.</p>
+    <p>Скажу честно: метод работает только если практиковать. Гарантировать за вас я ничего не могу, и обещать результат, который зависит от ваших действий, было бы нечестно. Но за то, чтобы практика случилась, отвечаю я. Это и есть то, за что платят.</p>
+  </div>
+</section>
+<section class="cream" id="rezultaty">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="eyebrow">Результаты</p>
+      <h2>Что меняется у людей</h2>
+      <p>Ниже — результаты личной работы с Екатериной и работы в мини-группах. Тем же методом работает вся команда менторов.</p>
+    </div>
+    <div class="cases">
+      <article class="case">
+        <p class="who">Брокер по недвижимости, Москва и зарубежье</p>
+        <dl>
+          <div><dt>Было</dt><dd>Нет постоянного дохода, долги, непонятно — оставаться или уезжать.</dd></div>
+          <div><dt>Через 6 месяцев</dt><dd>Желанная работа, постоянный доход, решённый вопрос с жизнью в Москве.</dd></div>
+        </dl>
+      </article>
+      <article class="case">
+        <p class="who">Кредитный и ипотечный брокер</p>
+        <dl>
+          <div><dt>Было</dt><dd>Работа в одиночку, клиенты только по рекомендациям, жизнь в цейтноте.</dd></div>
+          <div><dt>Через 4 месяца</dt><dd>Приглашения на телевидение как эксперта, зарубежные запросы, своё комьюнити брокеров, время на себя.</dd></div>
+        </dl>
+      </article>
+      <article class="case">
+        <p class="who">Продажи зарубежной недвижимости, Литва</p>
+        <dl>
+          <div><dt>Было</dt><dd>Неясно с доходом и деятельностью, нет своего пространства и времени.</dd></div>
+          <div><dt>Через 8 месяцев</dt><dd>Вернулось своё пространство, появились путешествия и отношения.</dd></div>
+        </dl>
+      </article>
+      <article class="case">
+        <p class="who">Автор и коуч, запрос на реализацию</p>
+        <dl>
+          <div><dt>Было</dt><dd>Страх проявления и сценарий «меня не видят — значит, я не нужна».</dd></div>
+          <div><dt>После курса сессий</dt><dd>Запустила проявление и свой подкаст, вернулась энергия на реализацию.</dd></div>
+        </dl>
+      </article>
+    </div>
+
+    <div class="quotes narrow">
+      <div class="quote">
+        <p>«Совершенно неожиданным для меня было осознание, что я до сих пор жду ответной реакции от людей. Я поняла, что именно это и не даёт мне пройти на новый уровень — ни материально, никак».</p>
+        <span>О стратегической встрече</span>
+      </div>
+      <div class="quote">
+        <p>«Я чувствую, что моё сознание меняется, и детальная качественная обратная связь с вашей стороны очень помогает продвинуться. Ещё помогает регулярность».</p>
+        <span>О сопровождении между встречами</span>
+      </div>
+      <div class="quote">
+        <p>«Осознать — не значит измениться. Процесс этот не быстрый, и провокаций жизнь тут же накидала — вагон. Работаем дальше».</p>
+        <span>Через месяц после первой встречи</span>
+      </div>
+      <div class="quote">
+        <p>«Чем мне нравится этот подход — это конкретными шагами».</p>
+        <span>О методе</span>
+      </div>
+      <div class="cta-row" style="margin-top:.6rem">
+        <a class="btn btn-ghost" href="https://t.me/reviewEkaterina">Больше отзывов и кейсов в Telegram</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="dark final">
+  <div class="wrap narrow" style="margin-inline:auto">
+    <h2>Три места. До конца декабря</h2>
+    <p class="muted" style="margin-inline:auto">Дальше — только работа с ментором команды, от 85 000 ₽. Это не хуже, это другое. Но лично со мной — в последний раз.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://app.lava.top/products/99229b28-70c9-43b8-bea9-cc6f185b3eb3">Занять место — 50 000 ₽</a>
+    </div>
+    <div class="contacts">
+      <a class="btn btn-ghost" href="https://t.me/EkaterinaVladyka">Задать вопрос в Telegram</a>
+    </div>
+  </div>
+</section>
+<section id="bot">
+  <div class="wrap narrow">
+    <p class="eyebrow">Если это не ваш момент</p>
+    <h2>Попробовать метод с ботом-консультантом</h2>
+    <p class="lead">Три места — это три места, и они подходят не каждому. Если сейчас не время для большой работы, метод можно проверить на своей ситуации: бот-консультант разбирает её по той же логике, только без меня рядом.</p>
+
+    <div class="panel">
+      <h3>Персональная карта причин и практик</h3>
+      <p>Вы описываете, что происходит. Бот разбирает причинно-следственные связи вашей ситуации и собирает карту — личный документ на ближайшие 30 дней:</p>
+      <ul class="ticks">
+        <li>что происходит сейчас и какие причины за этим стоят;</li>
+        <li>какие принципы нарушены и как именно это проявляется;</li>
+        <li>какие практики меняют причины, а не следствия;</li>
+        <li>что конкретно делать каждую неделю месяца.</li>
+      </ul>
+      <p style="margin-top:1.3rem">Это не гороскоп и не общие советы. Разбор вашей ситуации вашими словами — и план, по которому можно идти и проверять результат.</p>
+      <p class="price">990 ₽
+        <small>В пакет входит 20 сообщений и одна карта, срок — месяц. Когда сообщения закончатся, пакет можно взять снова.</small>
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://t.me/KarmicMentor_bot">Открыть бота в Telegram</a>
+      </div>
+    </div>
+
+    <p class="note">Бот работает тем же методом, что и личное сопровождение. Разница — в глубине разбора и в том, что рядом с вами человек. Это самый недорогой способ проверить метод на своей ситуации, прежде чем идти дальше.</p>
+  </div>
+</section>
+<section class="cream" id="dokumenty">
+  <div class="wrap narrow">
+    <p class="eyebrow">Документы</p>
+<h2 id="privacy">Политика конфиденциальности</h2>
+
+  <h3>1. Общие положения</h3>
+  <p>Настоящая политика определяет порядок обработки персональных данных пользователей сайта «Архитектура Перехода» и действует в отношении всей информации, которую оператор может получить о пользователе во время использования сайта.</p>
+  <p>Оператор: самозанятый Тойкина Л. Э., ИНН 771404493220, адрес электронной почты acquisitions.ve@gmail.com.</p>
+  <p>Обработка персональных данных осуществляется в соответствии с Федеральным законом от 27.07.2006 № 152-ФЗ «О персональных данных».</p>
+
+  <h3>2. Какие данные обрабатываются</h3>
+  <ul>
+    <li>имя, которое пользователь сообщает при обращении;</li>
+    <li>контактные данные: номер телефона, аккаунт в мессенджере, адрес электронной почты;</li>
+    <li>сведения о запросе и ситуации, которые пользователь сообщает добровольно при записи на встречу и в ходе сопровождения;</li>
+    <li>обезличенные данные о посещении сайта, если на сайте установлены сервисы аналитики.</li>
+  </ul>
+
+  <h3>3. Цели обработки</h3>
+  <ul>
+    <li>связь с пользователем и запись на стратегическую встречу;</li>
+    <li>оказание услуг сопровождения и связанная с ними переписка;</li>
+    <li>информирование о собственных услугах — только при согласии пользователя;</li>
+    <li>исполнение требований законодательства.</li>
+  </ul>
+
+  <h3>4. Правовые основания</h3>
+  <p>Обработка осуществляется на основании согласия пользователя, которое он даёт, направляя свои данные через сайт или мессенджер, а также в целях исполнения договора, стороной которого является пользователь.</p>
+
+  <h3>5. Передача третьим лицам</h3>
+  <p>Оператор не продаёт и не передаёт персональные данные третьим лицам, за исключением случаев, предусмотренных законом, и случаев, когда передача необходима для оказания услуги: ментору, привлечённому к сопровождению пользователя, и используемым сервисам связи и видеосвязи. Все привлечённые специалисты обязаны соблюдать конфиденциальность.</p>
+
+  <h3>6. Конфиденциальность содержания сессий</h3>
+  <p>Содержание встреч, переписки и материалов, созданных в ходе сопровождения, является конфиденциальным. Записи сессий доступны только пользователю, ведущему ментору и куратору программы и не передаются третьим лицам без согласия пользователя, кроме случаев, предусмотренных законом.</p>
+
+  <h3>7. Хранение и защита</h3>
+  <p>Данные хранятся не дольше, чем этого требуют цели обработки, а также сроки, установленные законодательством. Оператор принимает разумные организационные и технические меры для защиты данных от неправомерного доступа.</p>
+
+  <h3>8. Права пользователя</h3>
+  <p>Пользователь вправе запросить сведения об обработке своих данных, потребовать их уточнения, блокирования или удаления, а также отозвать согласие на обработку, направив обращение на acquisitions.ve@gmail.com. Обращение рассматривается в срок, установленный законом.</p>
+
+  <h3>9. Файлы cookie и аналитика</h3>
+  <p>Сайт может использовать файлы cookie и сервисы веб-аналитики для оценки посещаемости. Пользователь может отключить cookie в настройках браузера; часть функций сайта при этом может работать некорректно.</p>
+
+  <h3>10. Изменения политики</h3>
+  <p>Оператор вправе изменять настоящую политику. Актуальная редакция всегда размещена на этой странице.</p>
+
+  <hr class="rule">
+
+  <h2 id="oferta">Публичная оферта</h2>
+
+  <h3>1. Общие положения</h3>
+  <p>Настоящий документ является публичной офертой самозанятого Тойкиной Л. Э., ИНН 771404493220 (далее — Исполнитель), и содержит предложение заключить договор возмездного оказания услуг на указанных ниже условиях.</p>
+  <p>Акцептом оферты является оплата услуг Заказчиком. С момента акцепта договор считается заключённым.</p>
+
+  <h3>2. Предмет договора</h3>
+  <p>Исполнитель оказывает Заказчику услуги персонального сопровождения по программе «Архитектура Перехода»: стратегическая диагностика, формирование индивидуального маршрута изменений, сопровождение профильным ментором, поддержка в переписке между встречами и завершающая сессия.</p>
+  <p>Состав, длительность и стоимость программы определяются индивидуально по результатам стратегической встречи и фиксируются в переписке сторон.</p>
+
+  <h3>3. Формат оказания услуг</h3>
+  <ul>
+    <li>встречи проходят онлайн в Zoom по согласованному расписанию;</li>
+    <li>сопровождение между встречами осуществляется в мессенджере;</li>
+    <li>срок сопровождения обычно составляет от двух до шести месяцев;</li>
+    <li>язык оказания услуг — русский.</li>
+  </ul>
+
+  <h3>4. Стоимость и порядок оплаты</h3>
+  <p>Стоимость сопровождения начинается от 85 000 рублей и определяется индивидуально. Возможна оплата частями по согласованному графику. Исполнитель применяет специальный налоговый режим «Налог на профессиональный доход» и выдаёт чек в установленном порядке.</p>
+
+  <h3>5. Перенос и отмена встреч</h3>
+  <p>Встречу можно перенести, предупредив не позднее чем за 24 часа до согласованного времени. При отсутствии Заказчика на встрече без предупреждения встреча считается оказанной.</p>
+
+  <h3>6. Замена ментора</h3>
+  <p>Если взаимодействие с назначенным ментором не складывается, Заказчик вправе обратиться к Исполнителю с просьбой о замене. Исполнитель подбирает другого ментора либо продолжает сопровождение лично.</p>
+
+  <h3>7. Ответственность сторон</h3>
+  <p>Услуги носят консультационный и развивающий характер. Исполнитель не оказывает медицинских, психотерапевтических, юридических и финансовых услуг и не гарантирует конкретных материальных результатов, поскольку результат зависит в том числе от действий и вовлечённости Заказчика. Исполнитель обязуется оказывать услуги качественно, в согласованные сроки и с соблюдением конфиденциальности.</p>
+
+  <h3>8. Интеллектуальные права</h3>
+  <p>Материалы, практики и документы, передаваемые в ходе сопровождения, предназначены для личного использования Заказчиком и не подлежат распространению и публикации без письменного согласия Исполнителя.</p>
+
+  <h3>9. Реквизиты и связь</h3>
+  <p>Самозанятый Тойкина Л. Э., ИНН 771404493220.<br>
+  Электронная почта: acquisitions.ve@gmail.com<br>
+  Telegram: @EkaterinaVladyka · WhatsApp: +254 119 097 447</p>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <p><a href="#privacy">Политика конфиденциальности</a> · <a href="#oferta">Публичная оферта</a></p>
+    <p>Услуги оказывает самозанятый Тойкина Л. Э. · ИНН 771404493220 · acquisitions.ve@gmail.com</p>
+    <p>Telegram @EkaterinaVladyka · WhatsApp +254 119 097 447</p>
+    <p>© Архитектура Перехода, 2026</p>
+  </div>
+</footer>
+<div class="mobile-cta">
+  <a class="btn btn-primary" href="https://app.lava.top/products/99229b28-70c9-43b8-bea9-cc6f185b3eb3">Занять место — 50 000 ₽</a>
+</div>
+</body>
+</html>
