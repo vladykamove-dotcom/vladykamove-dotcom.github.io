@@ -33,7 +33,7 @@ a{color:var(--acc)} b{font-weight:700}
 .nav a{flex:none;font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surf);min-height:40px;display:flex;align-items:center}
 .nav a:hover,.nav a:focus-visible{border-color:var(--acc);color:var(--acc)}
 
-main section{display:flex;flex-direction:column;gap:14px;padding:28px 0 8px}
+main section{display:flex;flex-direction:column;gap:14px;padding-block:28px 8px}
 .p{margin:0;text-wrap:pretty}
 .eyebrow{margin:8px 0 0;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
 .opener{display:flex;flex-direction:column;gap:4px;margin-top:8px}
@@ -52,7 +52,7 @@ main section{display:flex;flex-direction:column;gap:14px;padding:28px 0 8px}
 .band{background:var(--ink);color:var(--ondark);margin-top:28px}
 .band .h2{color:#fff}
 .band .eyebrow{color:var(--accs)}
-.band section{padding:44px 0 36px}
+.band section{padding-block:44px 36px}
 .band .card{background:#222D3C;border-color:#33404F;color:var(--ondark)}
 .band .card-t{color:#fff}
 .band .sub{color:#A9A296}
@@ -114,18 +114,12 @@ footer a{color:var(--muted)}
       <a class="btn ghost" href="#kak">Как это устроено</a>
     </div>
 
-    <div class="author">
-      <img src="author.jpg" alt="Екатерина Владыка">
-      <div>
-        <p class="n">Екатерина Владыка</p>
-        <p>ICF-коуч с 2017 года и ментор по кармическому менеджменту (причинно-следственные связи). Больше 1000 часов личной работы с людьми. Автор метода «Архитектура Перехода».</p>
-      </div>
-    </div>
-  </div>
+</div>
 </header>
 
 <nav class="nav" aria-label="Разделы">
   <div class="wrap">
+    <a href="#vedut">Кто ведёт</a>
     <a href="#problema">Проблема</a>
     <a href="#yazyk">Язык метода</a>
     <a href="#kak">Как устроено</a>
@@ -137,6 +131,33 @@ footer a{color:var(--muted)}
 </nav>
 
 <main>
+
+<section id="vedut" class="wrap">
+  <div class="opener">
+    <p class="eyebrow">Кто ведёт</p>
+    <h2 class="h2">Два ментора на двенадцать человек</h2>
+    <div class="rule"></div>
+  </div>
+  <p class="p">Восемь недель группу ведём мы вдвоём. Дальше по тексту я часто пишу «мы с Лилией» — вот кто это.</p>
+
+  <div class="author">
+    <img src="author.jpg" alt="Екатерина Владыка">
+    <div>
+      <p class="n">Екатерина Владыка</p>
+      <p>Автор метода «Архитектура Перехода». Профессиональный коуч с 2017 года: Erickson Coaching International по программе, аккредитованной ICF, и Fowler International Academy. Больше тысячи часов личной работы с людьми. Кармический менеджмент изучала у геше Майкла Роуча, Питера и Марии Мёртл, Инны и Билла МакМайкл.</p>
+    </div>
+  </div>
+
+  <div class="author">
+    <div>
+      <p class="n">Лилия Тойкина</p>
+      <p>Ментор команды. Ведёт сопровождение по методу кармического менеджмента.</p>
+      <p class="sub">[Нужно дописать: опыт, специализация, ступени обучения. И прислать фото]</p>
+    </div>
+  </div>
+
+  <p class="p">Двенадцать мест — это не маркетинговое ограничение. Больше двенадцати человек мы вдвоём не заметим лично, а в этом весь смысл группы.</p>
+</section>
 
 <section id="problema" class="wrap">
   <div class="opener">
@@ -324,23 +345,6 @@ footer a{color:var(--muted)}
   <p class="p">Если дорожной карты у вас пока нет, но метод откликается — вам подойдёт второй тариф: мы сначала встретимся лично и соберём карту, а потом вы войдёте в группу уже с ней.</p>
 </section>
 
-<section id="vedut" class="wrap">
-  <div class="opener">
-    <p class="eyebrow">Кто ведёт</p>
-    <h2 class="h2">Два ментора на двенадцать человек</h2>
-    <div class="rule"></div>
-  </div>
-  <div class="card">
-    <p class="card-t">Екатерина Владыка</p>
-    <p class="p">Автор метода «Архитектура Перехода». Профессиональный коуч с 2017 года: Erickson Coaching International по программе, аккредитованной ICF, и Fowler International Academy. Больше тысячи часов личной работы с людьми. Кармический менеджмент изучала у геше Майкла Роуча, Питера и Марии Мёртл, Инны и Билла МакМайкл.</p>
-  </div>
-  <div class="card">
-    <p class="card-t">Лилия Тойкина</p>
-    <p class="p">Ментор команды. Ведёт сопровождение по методу кармического менеджмента.</p>
-    <p class="sub">[Нужно дописать: опыт, специализация, ступени обучения]</p>
-  </div>
-  <p class="p">Двенадцать мест — это не маркетинговое ограничение. Больше двенадцати человек мы вдвоём не заметим лично, а в этом весь смысл группы.</p>
-</section>
 
 </main>
 
