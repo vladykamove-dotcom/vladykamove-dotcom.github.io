@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Практика причин — группа практики кармического менеджмента</title>
+<meta name="description" content="Два месяца совместной практики кармического менеджмента. Старт 15 января, 12 мест, ведут Екатерина Владыка и Лилия Тойкина.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--ink:#1B2430;--bg:#F3EDE4;--surf:#FCF9F4;--line:#E2D7C6;--text:#2A2723;--muted:#6E655C;--acc:#8C6E43;--accs:#C9B08A;--ondark:#EDE6DA}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 Manrope,Inter,Arial,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+a{color:var(--acc)} b{font-weight:700}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+
+.hero{background:var(--ink);color:var(--ondark);padding:56px 0 40px}
+.hero .kick{margin:0 0 14px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accs)}
+.hero h1{margin:0;font-family:'Cormorant Garamond',Lora,Georgia,serif;font-weight:500;font-size:clamp(44px,9vw,68px);line-height:1.02;color:#fff}
+.hero .h1b{margin:6px 0 0;font-family:'Cormorant Garamond',Lora,Georgia,serif;font-style:italic;font-size:clamp(26px,5vw,36px);color:var(--accs)}
+.hero .lead{margin:20px 0 6px;font-size:18px;max-width:580px}
+.hero .meta{margin:0;font-size:14px;color:#A9A296}
+.hero .cta{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px}
+.author{margin-top:32px;display:flex;gap:20px;align-items:center;background:var(--surf);color:var(--text);border-radius:18px;padding:18px}
+.author img{flex:0 0 120px;width:120px;height:150px;object-fit:cover;object-position:50% 20%;border-radius:12px}
+.author .n{margin:0;font-family:'Cormorant Garamond',Lora,Georgia,serif;font-weight:600;font-size:26px;line-height:1.1;color:var(--ink)}
+.author p{margin:6px 0 0;font-size:15px;line-height:1.5}
+@media(max-width:480px){.author{flex-direction:column;align-items:flex-start}}
+
+.nav{position:sticky;top:0;z-index:5;background:rgba(243,237,228,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.nav .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+.nav a{flex:none;font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surf);min-height:40px;display:flex;align-items:center}
+.nav a:hover,.nav a:focus-visible{border-color:var(--acc);color:var(--acc)}
+
+main section{display:flex;flex-direction:column;gap:14px;padding:28px 0 8px}
+.p{margin:0;text-wrap:pretty}
+.eyebrow{margin:8px 0 0;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.opener{display:flex;flex-direction:column;gap:4px;margin-top:8px}
+.h2{margin:0;font-family:'Cormorant Garamond',Lora,Georgia,serif;font-weight:500;font-size:clamp(34px,6vw,44px);line-height:1.08;color:var(--ink);text-wrap:balance}
+.rule{width:48px;height:2px;background:var(--acc);margin:10px 0 4px}
+.h3{margin:12px 0 0;font-family:'Cormorant Garamond',Lora,Georgia,serif;font-weight:600;font-size:28px;line-height:1.2;color:var(--ink)}
+.list{margin:0;padding-left:24px;display:flex;flex-direction:column;gap:8px}
+.list li::marker{color:var(--acc);font-weight:700}
+.quote{margin:4px 0;background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:20px 24px;font-family:'Cormorant Garamond',Lora,Georgia,serif;font-style:italic;font-size:23px;line-height:1.35;color:var(--ink)}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:10px}
+.card-t{margin:0;font-family:'Cormorant Garamond',Lora,Georgia,serif;font-weight:600;font-size:25px;line-height:1.2;color:var(--ink)}
+.sub{margin:-6px 0 0;font-size:14px;color:var(--muted)}
+.lbl{margin:4px 0 0;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.hr{height:1px;background:var(--line);margin:12px 0}
+
+.band{background:var(--ink);color:var(--ondark);margin-top:28px}
+.band .h2{color:#fff}
+.band .eyebrow{color:var(--accs)}
+.band section{padding:44px 0 36px}
+.band .card{background:#222D3C;border-color:#33404F;color:var(--ondark)}
+.band .card-t{color:#fff}
+.band .sub{color:#A9A296}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:14px 26px;border-radius:999px;background:var(--acc);color:#fff;font-weight:700;font-size:16px;text-decoration:none;border:1px solid var(--acc)}
+.btn:hover,.btn:focus-visible{background:#765B35;border-color:#765B35;color:#fff}
+.btn.ghost{background:transparent;color:var(--accs);border-color:#4A5565}
+.btn.ghost:hover{background:#222D3C;color:#fff}
+
+.week{display:grid;gap:12px}
+.step{display:grid;grid-template-columns:118px minmax(0,1fr);gap:4px 18px;border-top:1px solid var(--line);padding-top:14px}
+.step .d{margin:0;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--acc)}
+.step .t{margin:0 0 4px;font-family:'Cormorant Garamond',Lora,Georgia,serif;font-weight:600;font-size:23px;line-height:1.2;color:var(--ink)}
+.step p{margin:0}
+@media(max-width:560px){.step{grid-template-columns:minmax(0,1fr)}}
+
+.tariffs{display:grid;gap:16px;grid-template-columns:1fr 1fr}
+@media(max-width:700px){.tariffs{grid-template-columns:1fr}}
+.tariff{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.tariff .price{margin:0;font-family:'Cormorant Garamond',Lora,Georgia,serif;font-weight:600;font-size:40px;line-height:1;color:var(--ink)}
+.tariff .for{margin:0;font-size:15px;color:var(--muted)}
+.tariff .btn{margin-top:auto}
+.band .tariff{color:var(--text)}
+.band .tariff .card-t{color:var(--ink)}
+.band .tariff .for,.band .tariff .sub{color:var(--muted)}
+.band .tariff .lbl{color:var(--acc)}
+.band .tariff .list{color:var(--text)}
+
+.two{display:grid;gap:16px;grid-template-columns:1fr 1fr}
+@media(max-width:700px){.two{grid-template-columns:1fr}}
+.yes li::marker{color:#3F6B4A}
+.no li::marker{color:#9A4A3C}
+
+details{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:0 20px}
+details+details{margin-top:10px}
+summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:700;font-size:17px;color:var(--ink);display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--acc);font-weight:700;font-size:22px;line-height:1}
+details[open] summary::after{content:"\2212"}
+details .a{padding:0 0 18px;color:var(--muted)}
+details .a p{margin:0 0 10px}
+details .a p:last-child{margin:0}
+
+footer{padding:40px 0 60px;font-size:14px;color:var(--muted)}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kick">Группа практики · старт 15 января</p>
+    <h1>Практика причин</h1>
+    <p class="h1b">два месяца, чтобы наконец начать</p>
+    <p class="lead">Вы знаете, какие семена (причины) нужно сажать. У вас есть дорожная карта практики. И вы к ней не возвращались. Эта группа существует ровно для того, чтобы практика случилась.</p>
+    <p class="meta">8 недель · 12 мест · ведут Екатерина Владыка и Лилия Тойкина</p>
+    <div class="cta">
+      <a class="btn" href="#tarify">Занять место</a>
+      <a class="btn ghost" href="#kak">Как это устроено</a>
+    </div>
+
+    <div class="author">
+      <img src="author.jpg" alt="Екатерина Владыка">
+      <div>
+        <p class="n">Екатерина Владыка</p>
+        <p>ICF-коуч с 2017 года и ментор по кармическому менеджменту (причинно-следственные связи). Больше 1000 часов личной работы с людьми. Автор метода «Архитектура Перехода».</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="nav" aria-label="Разделы">
+  <div class="wrap">
+    <a href="#problema">Проблема</a>
+    <a href="#yazyk">Язык метода</a>
+    <a href="#kak">Как устроено</a>
+    <a href="#praktiki">Практики</a>
+    <a href="#komu">Кому</a>
+    <a href="#tarify">Тарифы</a>
+    <a href="#voprosy">Вопросы</a>
+  </div>
+</nav>
+
+<main>
+
+<section id="problema" class="wrap">
+  <div class="opener">
+    <p class="eyebrow">Зачем это нужно</p>
+    <h2 class="h2">Вы знаете, что делать. И не делаете</h2>
+    <div class="rule"></div>
+  </div>
+  <p class="p">Вы были на консультации. Вы разобрали свою ситуацию, нашли причины и получили дорожную карту практики — что именно сеять, чтобы получить те результаты, которых вы хотите. В тот день всё было ясно.</p>
+  <p class="p">А потом вы закрыли ноутбук и вернулись в свою неделю. Через месяц вы в той же точке.</p>
+  <p class="p">Это не лень и не отсутствие воли. Между «понять» и «делать каждый день» лежит пропасть, которую почти никто не переходит в одиночку.</p>
+
+  <h3 class="h3">Три места, где практика обычно рассыпается</h3>
+  <div class="card">
+    <p class="lbl">Некому отчитаться</p>
+    <p class="p">Если отчёта не происходит, практика не отменяется — она просто тихо перестаёт случаться. Через две недели вы даже не вспомните, когда делали её последний раз.</p>
+  </div>
+  <div class="card">
+    <p class="lbl">Некому напомнить</p>
+    <p class="p">Медитация сохранена в избранное и не сделана ни разу. Время было. Не было того, кто спросит.</p>
+  </div>
+  <div class="card">
+    <p class="lbl">Некого услышать рядом</p>
+    <p class="p">Когда разбирают вас — ум защищается и закрывается. Когда разбирают другого — вдруг становится видно про себя. Это и есть групповая динамика, и в одиночку её взять неоткуда.</p>
+  </div>
+  <blockquote class="quote">Знания есть почти у всех. Не хватает человека, который рядом, когда практика начинает разваливаться — на третьей неделе, когда первый запал прошёл, а результата ещё не видно.</blockquote>
+</section>
+
+<section id="yazyk" class="wrap">
+  <div class="opener">
+    <p class="eyebrow">Язык метода</p>
+    <h2 class="h2">Причины и следствия</h2>
+    <div class="rule"></div>
+  </div>
+  <p class="p">Чтобы на страницах и на встречах мы говорили об одном и том же, напомню два слова метода.</p>
+  <div class="card">
+    <p class="card-t">Семена — это причины</p>
+    <p class="p">То, что мы делаем, говорим и думаем по отношению к другим людям.</p>
+  </div>
+  <div class="card">
+    <p class="card-t">Следствия — это результаты</p>
+    <p class="p">То, что из этих семян вырастает в нашей жизни: здоровье, деньги, отношения, дело, состояние, место.</p>
+  </div>
+  <p class="p">Мы создаём причины, чтобы получать желаемые следствия. Мы сеем семена, чтобы получать желаемые результаты. Это одно и то же, сказанное двумя способами, и дальше по тексту вы встретите оба.</p>
+  <p class="p">Всё, что приходит к нам, — урожай наших собственных семян. Это не приговор, а очень хорошая новость: значит, всё можно изменить.</p>
+</section>
+
+</main>
+
+<div class="band">
+<main>
+<section id="kak" class="wrap">
+  <div class="opener">
+    <p class="eyebrow">Что это</p>
+    <h2 class="h2">Группа, в которой практика наконец случается</h2>
+    <div class="rule"></div>
+  </div>
+  <p class="p">Восемь недель мы практикуем вместе. Встречаемся, делаем практики в прямом эфире, отчитываемся о сделанном, разбираем, что не пошло, и возвращаем друг друга в работу.</p>
+  <p class="p">Я не даю вам новую информацию. Вся нужная информация у вас уже есть — она в вашей дорожной карте. Я строю ритм, в котором вы её наконец применяете, и остаюсь рядом в тот момент, когда вы собираетесь бросить.</p>
+  <p class="p">Это не курс и не обучение. Это поле, в котором вы практикуете не одна.</p>
+
+  <h3 class="h3" style="color:#fff">Как устроена неделя</h3>
+  <div class="week">
+    <div class="step">
+      <p class="d">Понедельник</p>
+      <div>
+        <p class="t" style="color:#fff">Планинг на неделю</p>
+        <p class="p">Вы получаете план: какие семена сеять, какие практики делать, в каком объёме и зачем. Конкретно, под вашу дорожную карту, а не «подумайте о себе».</p>
+      </div>
+    </div>
+    <div class="step">
+      <p class="d">Всю неделю</p>
+      <div>
+        <p class="t" style="color:#fff">Чат с менторами</p>
+        <p class="p">Мы с Лилией в чате каждый день: напоминаем, отвечаем на вопросы, поправляем. Если вы остановились, мы это замечаем и возвращаем вас в работу.</p>
+      </div>
+    </div>
+    <div class="step">
+      <p class="d">Раз в неделю</p>
+      <div>
+        <p class="t" style="color:#fff">Совместная встреча, 60–90 минут</p>
+        <p class="p">Практикуем вместе в прямом эфире и разбираем живые ситуации участников. Все встречи остаются в записи.</p>
+      </div>
+    </div>
+    <div class="step">
+      <p class="d">Воскресенье</p>
+      <div>
+        <p class="t" style="color:#fff">Короткий отчёт</p>
+        <p class="p">Что сделано, что не сделано, что мешало. Отчёт — это не контроль, а единственное, что удерживает практику в неделе.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+</div>
+
+<main>
+
+<section id="praktiki" class="wrap">
+  <div class="opener">
+    <p class="eyebrow">Содержание</p>
+    <h2 class="h2">Что именно практикуем</h2>
+    <div class="rule"></div>
+  </div>
+  <p class="p">Это те же практики, что в гайде «Ритуал дня рождения по 4 цветкам» и в менторской работе. Разница в том, что здесь они наконец доводятся до регулярности.</p>
+
+  <div class="card">
+    <p class="card-t">Работа с семенами</p>
+    <p class="sub">Причины, которые вы создаёте намеренно</p>
+    <p class="p">Находим, каких семян (причин) вам не хватает под ваш запрос, и вы создаёте их для других людей — каждый день, осознанно, с фокусом. Это и есть основная механика метода: мы получаем то, что когда-то давали другим.</p>
+  </div>
+
+  <div class="card">
+    <p class="card-t">Кармический партнёр</p>
+    <p class="sub">Человек, для которого вы сеете</p>
+    <p class="p">Для регулярной практики нужен конкретный человек, которому вы на постоянной основе создаёте то качество, которого не хватает вам самой. В группе кармические партнёры находятся сами собой — внутри группы, а для кого-то ими становимся мы с Лилией.</p>
+  </div>
+
+  <div class="card">
+    <p class="card-t">Медитация радости</p>
+    <p class="sub">Полив посаженных семян</p>
+    <p class="p">Короткая ежедневная практика благодарности себе за уже посаженные хорошие семена. Семена растут медленно, а радость их ускоряет. Заканчивается посвящением — и от этого семя становится в разы сильнее.</p>
+  </div>
+
+  <div class="card">
+    <p class="card-t">Четыре силы</p>
+    <p class="sub">Очищение негативных семян</p>
+    <p class="p">Древняя тибетская практика: осознание, сожаление, ограничение, антидот. Убирает препятствия, которые блокируют желаемое. Разбираем, какие антидоты подходят именно вам, и делаем практику вместе, пока она не станет своей.</p>
+  </div>
+
+  <div class="card">
+    <p class="card-t">Тонглен</p>
+    <p class="sub">Практика, которую почти никто не делает один</p>
+    <p class="p">Тибетская медитация, до которой в одиночку доходят единицы — и которая прекрасно идёт в группе. Делаем её на совместных встречах.</p>
+  </div>
+
+  <div class="card">
+    <p class="card-t">Дневник по десяти этическим принципам</p>
+    <p class="sub">Ежедневное наблюдение</p>
+    <p class="p">Отслеживание себя по плюсам и минусам с антидотами. Основной рабочий инструмент метода и то, что превращает понимание в привычку.</p>
+  </div>
+
+  <p class="p">У каждого участника свой набор: практики подбираются под его дорожную карту. Встречи общие, рекомендации личные.</p>
+</section>
+
+<section id="poluchite" class="wrap">
+  <div class="opener">
+    <p class="eyebrow">Результат</p>
+    <h2 class="h2">Что вы получаете</h2>
+    <div class="rule"></div>
+  </div>
+  <ul class="list">
+    <li>Восемь недель, в которых практика происходит, а не планируется.</li>
+    <li>Привычку, которая остаётся после группы: два месяца — примерно тот срок, за который действие перестаёт требовать усилия.</li>
+    <li>Понимание, как метод работает на вашей жизни, а не в теории. Вы увидите свои собственные следствия (результаты), а не чужие.</li>
+    <li>Людей, которые идут тем же путём. По нашему опыту это то единственное, что надёжно удерживает человека в практике.</li>
+    <li>Двух менторов рядом каждый день, а не раз в месяц.</li>
+  </ul>
+</section>
+
+<section id="komu" class="wrap">
+  <div class="opener">
+    <p class="eyebrow">Кому</p>
+    <h2 class="h2">Для кого эта группа</h2>
+    <div class="rule"></div>
+  </div>
+  <div class="two">
+    <div class="card">
+      <p class="card-t">Вам сюда, если</p>
+      <ul class="list yes">
+        <li>вы были у меня на личной консультации или в менторстве, у вас есть дорожная карта практики — и вы к ней не возвращались;</li>
+        <li>вы знаете, что практиковать, но так и не начали;</li>
+        <li>вы начинали несколько раз и каждый раз останавливались через две недели;</li>
+        <li>вам тяжело идти одной, и вы честно себе в этом признаётесь.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <p class="card-t">Вам пока не сюда, если</p>
+      <ul class="list no">
+        <li>вы ищете новую информацию, а не практику;</li>
+        <li>вы хотите, чтобы изменения произошли без ваших ежедневных действий;</li>
+        <li>у вас нет двадцати минут в день — меньше не получится.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="p">Если дорожной карты у вас пока нет, но метод откликается — вам подойдёт второй тариф: мы сначала встретимся лично и соберём карту, а потом вы войдёте в группу уже с ней.</p>
+</section>
+
+<section id="vedut" class="wrap">
+  <div class="opener">
+    <p class="eyebrow">Кто ведёт</p>
+    <h2 class="h2">Два ментора на двенадцать человек</h2>
+    <div class="rule"></div>
+  </div>
+  <div class="card">
+    <p class="card-t">Екатерина Владыка</p>
+    <p class="p">Автор метода «Архитектура Перехода». Профессиональный коуч с 2017 года: Erickson Coaching International по программе, аккредитованной ICF, и Fowler International Academy. Больше тысячи часов личной работы с людьми. Кармический менеджмент изучала у геше Майкла Роуча, Питера и Марии Мёртл, Инны и Билла МакМайкл.</p>
+  </div>
+  <div class="card">
+    <p class="card-t">Лилия Тойкина</p>
+    <p class="p">Ментор команды. Ведёт сопровождение по методу кармического менеджмента.</p>
+    <p class="sub">[Нужно дописать: опыт, специализация, ступени обучения]</p>
+  </div>
+  <p class="p">Двенадцать мест — это не маркетинговое ограничение. Больше двенадцати человек мы вдвоём не заметим лично, а в этом весь смысл группы.</p>
+</section>
+
+</main>
+
+<div class="band">
+<main>
+<section id="tarify" class="wrap">
+  <div class="opener">
+    <p class="eyebrow">Участие</p>
+    <h2 class="h2">Два тарифа</h2>
+    <div class="rule"></div>
+  </div>
+  <div class="tariffs">
+    <div class="tariff">
+      <p class="lbl">Тариф 1</p>
+      <p class="card-t">Практика</p>
+      <p class="price">15 000 ₽</p>
+      <p class="for">Для тех, у кого уже есть дорожная карта практики: после менторства или личной консультации.</p>
+      <ul class="list">
+        <li>Восемь недель в группе</li>
+        <li>Еженедельные совместные встречи</li>
+        <li>Планинг на каждую неделю</li>
+        <li>Чат с менторами каждый день</li>
+        <li>Записи всех встреч</li>
+      </ul>
+      <a class="btn" href="https://t.me/EkaterinaVladyka">Занять место</a>
+    </div>
+    <div class="tariff">
+      <p class="lbl">Тариф 2</p>
+      <p class="card-t">Практика с картой</p>
+      <p class="price">29 000 ₽</p>
+      <p class="for">Для тех, у кого карты пока нет. Включает личную встречу со мной до старта.</p>
+      <ul class="list">
+        <li>Всё, что в первом тарифе</li>
+        <li>Личная диагностика со мной до старта</li>
+        <li>Дорожная карта практики, с которой вы входите в группу</li>
+      </ul>
+      <a class="btn" href="https://t.me/EkaterinaVladyka">Занять место с картой</a>
+    </div>
+  </div>
+  <div class="card">
+    <p class="card-t">Сроки</p>
+    <p class="p">Старт 15 января, финал 15 марта. Место закрепляется оплатой, по порядку поступления.</p>
+    <p class="p">Личные встречи по второму тарифу проходят с 10 по 14 января, поэтому решение по нему лучше принять до 10-го.</p>
+  </div>
+</section>
+</main>
+</div>
+
+<main>
+
+<section id="voprosy" class="wrap">
+  <div class="opener">
+    <p class="eyebrow">Частые вопросы</p>
+    <h2 class="h2">Отвечаю на главное</h2>
+    <div class="rule"></div>
+  </div>
+
+  <details open>
+    <summary>У меня правда нет времени</summary>
+    <div class="a"><p>Двадцать минут в день и одна встреча в неделю. Если этого нет — это честный ответ, что сейчас не ваш момент, и лучше не платить.</p></div>
+  </details>
+  <details>
+    <summary>Я боюсь, что опять не справлюсь</summary>
+    <div class="a"><p>Именно поэтому группа и существует. В одиночку вы уже пробовали и знаете результат. Здесь рядом двенадцать человек в том же процессе и два ментора, которые заметят, если вы пропали.</p></div>
+  </details>
+  <details>
+    <summary>Чем это отличается от менторства?</summary>
+    <div class="a"><p>В менторстве я веду вас лично и по вашему маршруту — это глубже и дороже. Здесь вы идёте сами, но в заданном ритме и не одна. Это разные продукты, и один не заменяет другой.</p></div>
+  </details>
+  <details>
+    <summary>У меня нет дорожной карты, но метод откликается</summary>
+    <div class="a"><p>Берите второй тариф. До старта мы встречаемся лично, разбираем вашу ситуацию, находим причины и собираем карту. В группу вы входите уже с ней.</p></div>
+  </details>
+  <details>
+    <summary>Я прошла ваш гайд-ритуал. Этого достаточно?</summary>
+    <div class="a"><p>Гайд даёт два списка семян — хороших и негативных — и это уже очень много. Но это не дорожная карта: в ней причины подобраны под конкретный запрос и разложены по неделям. Если вы были только на ритуале, вам тоже во второй тариф.</p></div>
+  </details>
+  <details>
+    <summary>А если я пропущу встречу?</summary>
+    <div class="a"><p>Все встречи в записи. Но группа работает за счёт присутствия, поэтому запись — страховка, а не основной формат.</p></div>
+  </details>
+  <details>
+    <summary>Нужно ли верить в кармический менеджмент?</summary>
+    <div class="a"><p>Нет. Нужно два месяца проверять на своей жизни. Метод работает с тем, что вы можете увидеть сами: ваши решения, отношения, действия и то, что из них вырастает.</p></div>
+  </details>
+  <details>
+    <summary>Что будет после двух месяцев?</summary>
+    <div class="a"><p>Для тех, кто захочет продолжать, откроется постоянный клуб практики по подписке. Но это решение вы примете в марте, а не сейчас.</p></div>
+  </details>
+</section>
+
+</main>
+
+<div class="band">
+<main>
+<section class="wrap">
+  <div class="opener">
+    <h2 class="h2">Вы уже знаете, что делать</h2>
+    <div class="rule"></div>
+  </div>
+  <p class="p">Осталось начать делать это — и не одной.</p>
+  <p class="p">Двенадцать мест. Старт 15 января.</p>
+  <div class="cta" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:10px">
+    <a class="btn" href="#tarify">Занять место</a>
+    <a class="btn ghost" href="https://t.me/EkaterinaVladyka">Задать вопрос в Telegram</a>
+  </div>
+</section>
+</main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>Екатерина Владыка · метод «Архитектура Перехода» · кармический менеджмент (причинно-следственные связи)</p>
+    <p><a href="https://vladykamove-dotcom.github.io/">Об «Архитектуре Перехода»</a> · <a href="https://vladykamove-dotcom.github.io/ritual/">Гайд-ритуал по 4 цветкам</a> · <a href="https://t.me/EkaterinaVladyka">@EkaterinaVladyka</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
