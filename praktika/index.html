@@ -74,6 +74,8 @@ main section{display:flex;flex-direction:column;gap:14px;padding-block:28px 8px}
 .tariff{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:12px}
 .tariff .price{margin:0;font-family:'Cormorant Garamond',Lora,Georgia,serif;font-weight:600;font-size:40px;line-height:1;color:var(--ink)}
 .tariff .price .was{font-size:24px;color:var(--muted);text-decoration:line-through;margin-right:12px;font-weight:500}
+.tariff .anchor{margin:8px 0 0;font-size:14px;line-height:1.5;color:var(--muted)}
+.band .tariffs + .note-anchor{margin:18px 0 0;font-size:15px;line-height:1.65;color:rgba(255,255,255,.72)}
 .tariff .for{margin:0;font-size:15px;color:var(--muted)}
 .tariff .btn{margin-top:auto}
 .band .tariff{color:var(--text)}
@@ -499,6 +501,7 @@ footer a{color:var(--muted)}
       <p class="lbl">Тариф 1</p>
       <p class="card-t">Практика</p>
       <p class="price"><span class="was">50 000 ₽</span>15 000 ₽</p>
+      <p class="anchor">50 000 ₽ — цена этой работы в личном менторстве</p>
       <p class="for">Для тех, у кого уже есть дорожная карта практики: после менторства или личной консультации.</p>
       <ul class="list">
         <li>Восемь недель в группе</li>
@@ -513,6 +516,7 @@ footer a{color:var(--muted)}
       <p class="lbl">Тариф 2</p>
       <p class="card-t">Практика с картой</p>
       <p class="price"><span class="was">89 000 ₽</span>29 000 ₽</p>
+      <p class="anchor">89 000 ₽ — цена этой работы в личном менторстве</p>
       <p class="for">Для тех, у кого карты пока нет. Включает личную встречу с одним из менторов до старта.</p>
       <ul class="list">
         <li>Всё, что в первом тарифе</li>
@@ -522,6 +526,7 @@ footer a{color:var(--muted)}
       <a class="btn" href="https://app.lava.top/products/d1509c53-d3ef-494a-99fa-9e58273f7e57">Занять место — 29 000 ₽</a>
     </div>
   </div>
+  <p class="note-anchor">Зачёркнутые цены — это стоимость той же работы со мной в личном формате. Это не скидка и не распродажа: мини-группа — новый продукт, и цена в ней другая, потому что меняется сам способ работы, а не её объём.</p>
   <div class="card">
     <p class="card-t">Сроки</p>
     <p class="p">Старт 15 января, финал 15 марта. Группа камерная, количество мест ограничено: место закрепляется оплатой, по порядку поступления.</p>
