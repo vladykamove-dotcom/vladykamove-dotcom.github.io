@@ -54,6 +54,8 @@
     if (ownText) { items.push(el); return; }
     Array.prototype.forEach.call(el.children, walk);
   }
+  // свёрнутые вопросы раскрываем, иначе их текст не виден и считается пустым
+  Array.prototype.forEach.call(document.querySelectorAll('details'), function (d) { d.open = true; });
   walk(document.body);
 
   items.forEach(function (el, i) {
