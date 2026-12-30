@@ -15,6 +15,7 @@
     '@media(max-width:900px){#edp{top:auto;bottom:0;width:100%;height:46vh;border-left:0;border-top:1px solid #E2D7C6}}',
     '#edp.min{height:52px;top:auto;bottom:0;width:260px;border-radius:14px 0 0 0}',
     '#edp.min .edbody,#edp.min .edfoot{display:none}',
+    'body.edmin{padding-right:0!important;padding-bottom:0!important}',
     '.edhead{flex:none;padding:14px 16px;border-bottom:1px solid #EFE7DA;display:flex;align-items:center;gap:10px}',
     '.edhead b{font-size:15px;color:#1B2430}',
     '.edcnt{margin-left:auto;background:#8C6E43;color:#fff;border-radius:999px;padding:2px 9px;font-size:12px;font-weight:700}',
@@ -105,7 +106,9 @@
 
   p.querySelector('.edmin').onclick = function () {
     p.classList.toggle('min');
+    document.body.classList.toggle('edmin', p.classList.contains('min'));
     this.textContent = p.classList.contains('min') ? '▲' : '—';
+    this.title = p.classList.contains('min') ? 'Развернуть' : 'Свернуть';
   };
 
   function render() {
