@@ -58,10 +58,15 @@
 
   items.forEach(function (el, i) {
     el.setAttribute('data-ed', i);
-    el.setAttribute('contenteditable', 'plaintext-only');
+    el.setAttribute('contenteditable', 'true');
     el.setAttribute('spellcheck', 'false');
     el.dataset.orig = el.innerText.replace(/\s+/g, ' ').trim();
     el.addEventListener('input', onInput);
+    el.addEventListener('paste', function (ev) {
+      ev.preventDefault();
+      var txt = (ev.clipboardData || window.clipboardData).getData('text');
+      document.execCommand('insertText', false, txt);
+    });
     el.addEventListener('blur', save);
   });
   document.addEventListener('click', function (e) {
